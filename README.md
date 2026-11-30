@@ -41,6 +41,3 @@ At scale: CDC for about 200 MySQL tables into Iceberg on a 3-minute commit cycle
 - [intellij-branch-tab-title](https://github.com/seunggabi/intellij-branch-tab-title): git branch + terminal status (⏳/✓) in IntelliJ window tabs · [Marketplace](https://plugins.jetbrains.com/plugin/35988-branch-tab-title)
 
 [![Stars](https://img.shields.io/github/stars/seunggabi/intellij-branch-tab-title?style=social)](https://github.com/seunggabi/intellij-branch-tab-title/stargazers)
-
-#### [ai-heatmap](https://github.com/seunggabi/ai-heatmap)
-![ai-heatmap](https://seunggabi-ai-heatmap.vercel.app/api/heatmap?colorScheme=dark)
