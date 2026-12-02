@@ -28,6 +28,7 @@ At scale: CDC for about 200 MySQL tables into Iceberg on a 3-minute commit cycle
 
 [seunggabi.github.io](https://seunggabi.github.io/): 100+ posts on CDC, Kafka Connect, Iceberg, Flink and Spark internals, system design, and notes from production. Recent:
 
+- [When long task names all look the same in the Airflow grid](https://seunggabi.github.io/posts/airflow-long-task-names/)
 - [Fetching the job JAR from S3 in `flink run` (FLINK-6405)](https://seunggabi.github.io/posts/flink-cli-remote-jar/)
 - [Why `max_active_runs=1` DAGs stall in Airflow](https://seunggabi.github.io/posts/airflow-max-active-runs-deadlock/)
 - [Excluding DAGs by tag and name in the Airflow DAG list](https://seunggabi.github.io/posts/airflow-dag-list-exclude/)
