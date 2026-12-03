@@ -1,6 +1,6 @@
 ## Data Engineer · CDC, Streaming, Lakehouse
 
-10 years in software, 8+ years in data engineering. I build and run data platforms from CDC and streaming to an Iceberg lakehouse and BI. When the root cause is in open source, I fix it upstream: 94 PRs to 49 repositories since 2018, 39 merged.
+10 years in software, 8+ years in data engineering. I build and run data platforms from CDC and streaming to an Iceberg lakehouse and BI. When the root cause is in open source, I fix it upstream: 94 PRs to 49 repositories since 2018, 40 merged.
 
 At scale: CDC for about 200 MySQL tables into Iceberg on a 3-minute commit cycle, millions of app events a day, 1,300+ Airflow DAGs, and a log system handling hundreds of millions of events a day.
 
@@ -12,7 +12,7 @@ At scale: CDC for about 200 MySQL tables into Iceberg on a 3-minute commit cycle
 
 ### Merged open source
 
-- **Apache Superset**: `epoch_us` dataset time format ([#44500](https://github.com/apache/superset/pull/44500)), MCP API key scope limits ([#45272](https://github.com/apache/superset/pull/45272)), dropdowns no longer cover modal buttons ([#46572](https://github.com/apache/superset/pull/46572)), CI and test fixes ([#44513](https://github.com/apache/superset/pull/44513), [#46582](https://github.com/apache/superset/pull/46582), [#46633](https://github.com/apache/superset/pull/46633), [#46647](https://github.com/apache/superset/pull/46647), [#46669](https://github.com/apache/superset/pull/46669))
+- **Apache Superset**: optional download reason for CSV/XLSX exports, logged to the Action Log, after [SIP-230](https://github.com/apache/superset/issues/44512) passed its vote ([#44499](https://github.com/apache/superset/pull/44499)), `epoch_us` dataset time format ([#44500](https://github.com/apache/superset/pull/44500)), MCP API key scope limits ([#45272](https://github.com/apache/superset/pull/45272)), dropdowns no longer cover modal buttons ([#46572](https://github.com/apache/superset/pull/46572)), CI and test fixes ([#44513](https://github.com/apache/superset/pull/44513), [#46582](https://github.com/apache/superset/pull/46582), [#46633](https://github.com/apache/superset/pull/46633), [#46647](https://github.com/apache/superset/pull/46647), [#46669](https://github.com/apache/superset/pull/46669))
 - **Apache Spark**: `SparkSession.builder.config(Map)`, shipped in 3.4.0 ([#37478](https://github.com/apache/spark/pull/37478))
 - **Apache Airflow**: long task names stay readable in the grid and graph · `TableauOperator` template fields ([#29360](https://github.com/apache/airflow/pull/29360)) · Airflow Helm chart release name fix ([#589](https://github.com/airflow-helm/charts/pull/589))
 - **PyAthena**: complex type parsing fix ([#763](https://github.com/pyathena-dev/PyAthena/pull/763))
@@ -22,7 +22,7 @@ At scale: CDC for about 200 MySQL tables into Iceberg on a 3-minute commit cycle
 - **Apache Flink**: let `flink run` fetch and cache the job JAR from `s3://`, `hdfs://` and other URIs, for [FLINK-6405](https://issues.apache.org/jira/browse/FLINK-6405), open since 2017 ([#30140](https://github.com/apache/flink/pull/30140), draft, in dev@ discussion)
 - **Apache Airflow**: fix DAG runs stuck with `max_active_runs=1` ([#77603](https://github.com/apache/airflow/pull/77603), [#77604](https://github.com/apache/airflow/pull/77604)) · exclude DAGs by tag and by `-term` search in the DAG list ([#77622](https://github.com/apache/airflow/pull/77622))
 - **Apache Iceberg**: Kafka Connect, case-insensitive `id-columns` lookup ([#19042](https://github.com/apache/iceberg/pull/19042))
-- **Apache Superset**: keep viewers when saving a dashboard from edit mode ([#46239](https://github.com/apache/superset/pull/46239)) · a Done action for multi-select dropdowns ([#46717](https://github.com/apache/superset/pull/46717)) · download reason logging, [SIP-230](https://github.com/apache/superset/issues/44512) passed its vote and the implementation is in review ([#44499](https://github.com/apache/superset/pull/44499))
+- **Apache Superset**: keep viewers when saving a dashboard from edit mode ([#46239](https://github.com/apache/superset/pull/46239)) · a Done action for multi-select dropdowns ([#46717](https://github.com/apache/superset/pull/46717))
 
 ### Writing
 
