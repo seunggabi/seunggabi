@@ -38,7 +38,7 @@ At scale: CDC for about 200 MySQL tables into Iceberg on a 3-minute commit cycle
 ### Side projects
 
 - [claude-dashboard](https://github.com/seunggabi/claude-dashboard): k9s-style TUI for Claude Code sessions (Go, Bubble Tea, tmux)
+- [jetbrains-agent-tabs](https://github.com/seunggabi/jetbrains-agent-tabs): JetBrains IDE plugin that shows each project's branch and agent state (⏳/❓/✓) on its tab, paired with claude-dashboard · [Marketplace](https://plugins.jetbrains.com/plugin/37068-agent-tabs)
 - [cron-manager](https://github.com/seunggabi/cron-manager): crontab GUI desktop app (Electron)
-- [intellij-branch-tab-title](https://github.com/seunggabi/intellij-branch-tab-title): git branch + terminal status (⏳/✓) in IntelliJ window tabs · [Marketplace](https://plugins.jetbrains.com/plugin/35988-branch-tab-title)
 
-[![Stars](https://img.shields.io/github/stars/seunggabi/intellij-branch-tab-title?style=social)](https://github.com/seunggabi/intellij-branch-tab-title/stargazers)
+[![Stars](https://img.shields.io/github/stars/seunggabi/jetbrains-agent-tabs?style=social)](https://github.com/seunggabi/jetbrains-agent-tabs/stargazers)
