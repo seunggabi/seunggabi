@@ -39,7 +39,7 @@ At scale: CDC for about 200 MySQL tables into Iceberg on a 3-minute commit cycle
 
 - [claude-dashboard](https://github.com/seunggabi/claude-dashboard): k9s-style TUI for Claude Code sessions (Go, Bubble Tea, tmux)
 - [jetbrains-agent-tabs](https://github.com/seunggabi/jetbrains-agent-tabs): JetBrains IDE plugin that shows each project's branch and agent state (⏳/❓/✓) on its tab, paired with claude-dashboard · [Marketplace](https://plugins.jetbrains.com/plugin/37068-agent-tabs)
-- [jetbrains-index-ignore](https://github.com/seunggabi/jetbrains-index-ignore): JetBrains IDE plugin that excludes folders from indexing with a `.indexignore` file in `.gitignore` syntax
+- [jetbrains-index-ignore](https://github.com/seunggabi/jetbrains-index-ignore): JetBrains IDE plugin that excludes folders from indexing with a `.indexignore` file in `.gitignore` syntax · [Marketplace](https://plugins.jetbrains.com/plugin/37071-index-ignore)
 - [agent-kakao](https://github.com/seunggabi/agent-kakao): CLI and MCP server that lets AI agents read and send KakaoTalk messages through the desktop app (Windows, macOS)
 - [mac-ops](https://github.com/seunggabi/mac-ops): macOS cleanup CLI that keeps removed files for 72 hours so they can be restored, with [mac-optimize](https://github.com/seunggabi/mac-optimize), a Claude Code skill that checks the Mac with parallel agents
 - [cron-manager](https://github.com/seunggabi/cron-manager): crontab GUI desktop app (Electron)
