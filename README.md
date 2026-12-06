@@ -43,5 +43,6 @@ At scale: CDC for about 200 MySQL tables into Iceberg on a 3-minute commit cycle
 - [agent-kakao](https://github.com/seunggabi/agent-kakao): CLI and MCP server that lets AI agents read and send KakaoTalk messages through the desktop app (Windows, macOS)
 - [mac-ops](https://github.com/seunggabi/mac-ops): macOS cleanup CLI that keeps removed files for 72 hours so they can be restored, with [mac-optimize](https://github.com/seunggabi/mac-optimize), a Claude Code skill that checks the Mac with parallel agents
 - [cron-manager](https://github.com/seunggabi/cron-manager): crontab GUI desktop app (Electron)
+- Three Whale browser extensions (auto-skip, auto-refresh, clip-history): 60,000+ users in total (as of Nov 2024)
 
 [![Stars](https://img.shields.io/github/stars/seunggabi/jetbrains-agent-tabs?style=social)](https://github.com/seunggabi/jetbrains-agent-tabs/stargazers)
