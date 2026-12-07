@@ -1,6 +1,6 @@
 ## Data Engineer · CDC, Streaming, Lakehouse
 
-10 years in software, 8+ years in data engineering. I build and run data platforms from CDC and streaming to an Iceberg lakehouse and BI. When the root cause is in open source, I fix it upstream: 96 PRs to 50 repositories since 2018, 43 merged.
+10 years in software, 8+ years in data engineering. I build and run data platforms from CDC and streaming to an Iceberg lakehouse and BI. When the root cause is in open source, I fix it upstream: 101 PRs to 50 repositories since 2018, 43 merged.
 
 At scale: CDC for about 200 MySQL tables into Iceberg on a 3-minute commit cycle, millions of app events a day, 1,300+ Airflow DAGs, and a log system handling hundreds of millions of events a day.
 
@@ -22,7 +22,7 @@ At scale: CDC for about 200 MySQL tables into Iceberg on a 3-minute commit cycle
 - **Apache Flink**: let `flink run` fetch and cache the job JAR from `s3://`, `hdfs://` and other URIs, for [FLINK-6405](https://issues.apache.org/jira/browse/FLINK-6405), open since 2017 ([#30140](https://github.com/apache/flink/pull/30140), draft, in dev@ discussion)
 - **Apache Airflow**: fix DAG runs stuck with `max_active_runs=1` ([#77603](https://github.com/apache/airflow/pull/77603), [#77604](https://github.com/apache/airflow/pull/77604)) · exclude DAGs by tag and by `-term` search in the DAG list ([#77622](https://github.com/apache/airflow/pull/77622))
 - **Apache Iceberg**: Kafka Connect, case-insensitive `id-columns` lookup ([#19042](https://github.com/apache/iceberg/pull/19042))
-- **Apache Superset**: keep viewers when saving a dashboard from edit mode ([#46239](https://github.com/apache/superset/pull/46239)) (approved) · viewers and last modified on the tag entities page ([#47049](https://github.com/apache/superset/pull/47049)) · a Done action for multi-select dropdowns ([#46717](https://github.com/apache/superset/pull/46717))
+- **Apache Superset**: keep viewers when saving a dashboard from edit mode ([#46239](https://github.com/apache/superset/pull/46239)) (approved) · viewers and last modified on the tag entities page ([#47049](https://github.com/apache/superset/pull/47049)) · cache series: expiry time, data age, timeout help, IN filter cache sharing, usage stats ([#47099](https://github.com/apache/superset/pull/47099)-[#47103](https://github.com/apache/superset/pull/47103)) · a Done action for multi-select dropdowns ([#46717](https://github.com/apache/superset/pull/46717))
 
 ### Writing
 
