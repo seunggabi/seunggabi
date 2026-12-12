@@ -1,6 +1,6 @@
 ## Data Engineer · CDC, Streaming, Lakehouse
 
-10 years in software, 8+ years in data engineering. I build and run data platforms from CDC and streaming to an Iceberg lakehouse and BI. When the root cause is in open source, I fix it upstream: 124 PRs to 50 repositories since 2018, 61 merged.
+10 years in software, 8+ years in data engineering. I build and run data platforms from CDC and streaming to an Iceberg lakehouse and BI. When the root cause is in open source, I fix it upstream: 133 PRs to 53 repositories since 2018, 62 merged.
 
 At scale: CDC for about 200 MySQL tables into Iceberg on a 3-minute commit cycle, millions of app events a day, 1,300+ Airflow DAGs, and a log system handling hundreds of millions of events a day.
 
@@ -16,6 +16,7 @@ At scale: CDC for about 200 MySQL tables into Iceberg on a 3-minute commit cycle
 - **Apache Spark**: `SparkSession.builder.config(Map)`, shipped in 3.4.0 ([#37478](https://github.com/apache/spark/pull/37478))
 - **Apache Airflow**: long task names stay readable in the grid and graph · auto-refresh on the Pools page ([#78609](https://github.com/apache/airflow/pull/78609)) · `TableauOperator` template fields ([#29360](https://github.com/apache/airflow/pull/29360)) · Airflow Helm chart release name fix ([#589](https://github.com/airflow-helm/charts/pull/589))
 - **PyAthena**: complex type parsing fix ([#763](https://github.com/pyathena-dev/PyAthena/pull/763))
+- **Apache Pinot**: fixed the master `pinot-core` test compile break ([#20543](https://github.com/apache/pinot/pull/20543))
 
 ### In review
 
