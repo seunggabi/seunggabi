@@ -1,6 +1,6 @@
 ## Data Engineer · CDC, Streaming, Lakehouse
 
-10 years in software, 8+ years in data engineering. I build and run data platforms from CDC and streaming to an Iceberg lakehouse and BI. When the root cause is in open source, I fix it upstream: 136 PRs to 55 repositories since 2018, 65 merged.
+10 years in software, 8+ years in data engineering. I build and run data platforms from CDC and streaming to an Iceberg lakehouse and BI. When the root cause is in open source, I fix it upstream: 164 PRs to 79 repositories since 2018, 68 merged.
 
 At scale: CDC for about 200 MySQL tables into Iceberg on a 3-minute commit cycle, millions of app events a day, 1,300+ Airflow DAGs, and a log system handling hundreds of millions of events a day.
 
@@ -18,6 +18,9 @@ At scale: CDC for about 200 MySQL tables into Iceberg on a 3-minute commit cycle
 - **PyAthena**: complex type parsing fix ([#763](https://github.com/pyathena-dev/PyAthena/pull/763))
 - **Apache Pinot**: fixed the master `pinot-core` test compile break ([#20543](https://github.com/apache/pinot/pull/20543))
 - **Apache Paimon**: fixed a flaky pypaimon concurrency test by replacing a sleep with a barrier ([#11848](https://github.com/apache/paimon/pull/11848))
+- **Roboflow Supervision**: stopped `pull_request` runs from saving uv caches, so PR-scoped caches stop filling the 10 GB cache quota ([#3286](https://github.com/roboflow/supervision/pull/3286))
+- **audb**: fixed stream shuffle losing rows with duplicated index entries ([#610](https://github.com/audeering/audb/pull/610))
+- **Orca**: dropped a mobile web bundle CI cache that never got a hit ([#67611](https://github.com/stablyai/orca/pull/67611))
 
 ### In review
 
