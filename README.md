@@ -1,6 +1,6 @@
 ## Data Engineer · CDC, Streaming, Lakehouse
 
-10 years in software, 8+ years in data engineering. I build and run data platforms from CDC and streaming to an Iceberg lakehouse and BI. When the root cause is in open source, I fix it upstream: 165 PRs to 80 repositories since 2018, 71 merged.
+10 years in software, 8+ years in data engineering. I build and run data platforms from CDC and streaming to an Iceberg lakehouse and BI. When the root cause is in open source, I fix it upstream: 166 PRs to 80 repositories since 2018, 71 merged.
 
 At scale: CDC for about 200 MySQL tables into Iceberg on a 3-minute commit cycle, millions of app events a day, 1,300+ Airflow DAGs, and a log system handling hundreds of millions of events a day.
 
@@ -26,6 +26,7 @@ At scale: CDC for about 200 MySQL tables into Iceberg on a 3-minute commit cycle
 ### In review
 
 - **Apache Flink**: let `flink run` fetch and cache the job JAR from `s3://`, `hdfs://` and other URIs, for [FLINK-6405](https://issues.apache.org/jira/browse/FLINK-6405), open since 2017 ([#30140](https://github.com/apache/flink/pull/30140), draft, in dev@ discussion)
+- **Apache Pinot**: fixed `Sum0AggregationFunctionTest` compilation after the `SegmentIndexCreationDriver` rename, a master test compile break from a merge race ([#20562](https://github.com/apache/pinot/pull/20562))
 - **Apache Airflow**: fix DAG runs stuck with `max_active_runs=1` ([#77603](https://github.com/apache/airflow/pull/77603), [#77604](https://github.com/apache/airflow/pull/77604)) · exclude DAGs by tag and by `-term` search in the DAG list ([#77622](https://github.com/apache/airflow/pull/77622))
 - **Apache Iceberg**: Kafka Connect, case-insensitive `id-columns` lookup ([#19042](https://github.com/apache/iceberg/pull/19042))
 - **Apache Superset**: cache series: usage stats ([#47103](https://github.com/apache/superset/pull/47103)) · `superset doctor` extensions (SIP [#47258](https://github.com/apache/superset/issues/47258), under vote; [#47181](https://github.com/apache/superset/pull/47181), [#47182](https://github.com/apache/superset/pull/47182), [#47183](https://github.com/apache/superset/pull/47183), [#47184](https://github.com/apache/superset/pull/47184), [#47185](https://github.com/apache/superset/pull/47185), [#47188](https://github.com/apache/superset/pull/47188), [#47202](https://github.com/apache/superset/pull/47202)) · Snowflake query cost estimation ([#47179](https://github.com/apache/superset/pull/47179))
