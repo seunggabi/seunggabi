@@ -1,6 +1,6 @@
 ## Data Engineer · CDC, Streaming, Lakehouse
 
-10 years in software, 8+ years in data engineering. I build and run data platforms from CDC and streaming to an Iceberg lakehouse and BI. When the root cause is in open source, I fix it upstream: 200 PRs to 110 repositories since 2018, 78 merged.
+10 years in software, 8+ years in data engineering. I build and run data platforms from CDC and streaming to an Iceberg lakehouse and BI. When the root cause is in open source, I fix it upstream: 201 PRs to 110 repositories since 2018, 79 merged.
 
 At scale: CDC for about 200 MySQL tables into Iceberg on a 3-minute commit cycle, millions of app events a day, 1,300+ Airflow DAGs, and a log system handling hundreds of millions of events a day.
 
@@ -26,6 +26,7 @@ At scale: CDC for about 200 MySQL tables into Iceberg on a 3-minute commit cycle
 - **ast-grep**: keyed the clippy CI cache on `Cargo.lock` and saved it only on main, so PR runs stop filling the 10 GB cache quota ([#3185](https://github.com/ast-grep/ast-grep/pull/3185))
 - **Faiss**: saved the CI ccache only on main, so PR-scoped caches (about half of the 10 GB quota) stop piling up ([#6091](https://github.com/facebookresearch/faiss/commit/3634d63b734440a1bc3895bae9e2293c69799fe2))
 - **Apache OpenDAL**: stopped caching JDKs and the Dart binding target directory, freeing 5.8 GB of an 11.59 GB Actions cache that was over the 10 GB limit ([#9808](https://github.com/apache/opendal/pull/9808))
+- **Apache XTable**: saved the Spark validation workflow's Maven cache only on main, so PR runs stop filling the 10 GB Actions cache quota ([#1074](https://github.com/apache/incubator-xtable/pull/1074))
 - **Rollup**: fixed a React issue link in the docs and a source comment that 404ed after the repository moved ([#6748](https://github.com/rollup/rollup/pull/6748))
 - **delta-rs**: fixed Python docs that called methods `DeltaTable` does not have, using the real public ones ([#5231](https://github.com/delta-io/delta-rs/pull/5231))
 
