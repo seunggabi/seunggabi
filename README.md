@@ -1,6 +1,6 @@
 ## Data Engineer · CDC, Streaming, Lakehouse
 
-10 years in software, 8+ years in data engineering. I build and run data platforms from CDC and streaming to an Iceberg lakehouse and BI. When the root cause is in open source, I fix it upstream: 187 PRs to 98 repositories since 2018, 77 merged.
+10 years in software, 8+ years in data engineering. I build and run data platforms from CDC and streaming to an Iceberg lakehouse and BI. When the root cause is in open source, I fix it upstream: 200 PRs to 110 repositories since 2018, 78 merged.
 
 At scale: CDC for about 200 MySQL tables into Iceberg on a 3-minute commit cycle, millions of app events a day, 1,300+ Airflow DAGs, and a log system handling hundreds of millions of events a day.
 
@@ -21,6 +21,7 @@ At scale: CDC for about 200 MySQL tables into Iceberg on a 3-minute commit cycle
 - **Apache Paimon**: fixed a flaky pypaimon concurrency test by replacing a sleep with a barrier ([#11848](https://github.com/apache/paimon/pull/11848)), split the slowest Spark 3 and Spark 4 Java CI suites into two jobs each ([#11860](https://github.com/apache/paimon/pull/11860))
 - **Roboflow Supervision**: stopped `pull_request` runs from saving uv caches, so PR-scoped caches stop filling the 10 GB cache quota ([#3286](https://github.com/roboflow/supervision/pull/3286))
 - **audb**: fixed stream shuffle losing rows with duplicated index entries ([#610](https://github.com/audeering/audb/pull/610))
+- **oh-my-claudecode**: moved the lint and path-gate CI jobs from Node 20 to Node 24, where `npm ci` takes under 10 s instead of ~60 s despite a cache hit ([#5353](https://github.com/Yeachan-Heo/oh-my-claudecode/pull/5353))
 - **Orca**: dropped a mobile web bundle CI cache that never got a hit ([#67611](https://github.com/stablyai/orca/pull/67611))
 - **ast-grep**: keyed the clippy CI cache on `Cargo.lock` and saved it only on main, so PR runs stop filling the 10 GB cache quota ([#3185](https://github.com/ast-grep/ast-grep/pull/3185))
 - **Faiss**: saved the CI ccache only on main, so PR-scoped caches (about half of the 10 GB quota) stop piling up ([#6091](https://github.com/facebookresearch/faiss/commit/3634d63b734440a1bc3895bae9e2293c69799fe2))
