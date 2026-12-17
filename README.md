@@ -1,6 +1,6 @@
 ## Data Engineer · CDC, Streaming, Lakehouse
 
-10 years in software, 8+ years in data engineering. I build and run data platforms from CDC and streaming to an Iceberg lakehouse and BI. When the root cause is in open source, I fix it upstream: 211 PRs to 115 repositories since 2018, 84 merged.
+10 years in software, 8+ years in data engineering. I build and run data platforms from CDC and streaming to an Iceberg lakehouse and BI. When the root cause is in open source, I fix it upstream: 211 PRs to 115 repositories since 2018, 85 merged.
 
 At scale: CDC for about 200 MySQL tables into Iceberg on a 3-minute commit cycle, millions of app events a day, 1,300+ Airflow DAGs, and a log system handling hundreds of millions of events a day.
 
@@ -33,6 +33,7 @@ At scale: CDC for about 200 MySQL tables into Iceberg on a 3-minute commit cycle
 - **Apache ShardingSphere ElasticJob**: restored the Maven cache without saving it on pull requests (setup-java v6 `cache-read-only`), so PR runs stop filling the 10 GB Actions cache quota ([#2652](https://github.com/apache/shardingsphere-elasticjob/pull/2652))
 - **Rollup**: fixed a React issue link in the docs and a source comment that 404ed after the repository moved ([#6748](https://github.com/rollup/rollup/pull/6748))
 - **Apache Hudi (hudi-rs)**: pinned a DataFusion link in the `avro_to_arrow` README that 404ed to tag 53.1.0, the last release that still has that directory ([#1304](https://github.com/apache/hudi-rs/pull/1304))
+- **Starship**: saved the CI rust-cache only on pushes to `main` and `v1-main` (`save-if`), so PR runs stop filling the 10 GB Actions cache quota ([#7978](https://github.com/starship/starship/pull/7978))
 - **delta-rs**: fixed Python docs that called methods `DeltaTable` does not have, using the real public ones ([#5231](https://github.com/delta-io/delta-rs/pull/5231))
 
 ### In review
