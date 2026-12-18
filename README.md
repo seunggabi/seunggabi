@@ -1,6 +1,6 @@
 ## Data Engineer · CDC, Streaming, Lakehouse
 
-10 years in software, 8+ years in data engineering. I build and run data platforms from CDC and streaming to an Iceberg lakehouse and BI. When the root cause is in open source, I fix it upstream: 235 PRs to 134 repositories since 2018, 91 merged.
+10 years in software, 8+ years in data engineering. I build and run data platforms from CDC and streaming to an Iceberg lakehouse and BI. When the root cause is in open source, I fix it upstream: 235 PRs to 134 repositories since 2018, 92 merged.
 
 At scale: CDC for about 200 MySQL tables into Iceberg on a 3-minute commit cycle, millions of app events a day, 1,300+ Airflow DAGs, and a log system handling hundreds of millions of events a day.
 
@@ -39,6 +39,7 @@ At scale: CDC for about 200 MySQL tables into Iceberg on a 3-minute commit cycle
 - **Apache IoTDB**: replaced the two CI badges at the top of `README_ZH.md` that pointed at deleted workflows (404) with the `Unit-Test` and `codecov` badges `README.md` already uses ([#19697](https://github.com/apache/iotdb/pull/19697))
 - **Apache brpc**: replaced the HTTP/2 spec link in the overview docs that returned 404 with the RFC 9113 page ([#3823](https://github.com/apache/brpc/pull/3823)), and made CI build caches save only on master push and restore-only on pull requests ([#3822](https://github.com/apache/brpc/pull/3822))
 - **Apache Druid**: fixed three dead README links: removed the CodeQL Config badge row for a deleted workflow, and repointed the 404 querying docs link and the website-src `_data` path ([#21222](https://github.com/apache/druid/pull/21222))
+- **Bacon**: fixed the README example that used the removed `--path` option, now `--project` ([#476](https://github.com/Canop/bacon/pull/476))
 - **delta-rs**: fixed Python docs that called methods `DeltaTable` does not have, using the real public ones ([#5231](https://github.com/delta-io/delta-rs/pull/5231))
 
 ### In review
