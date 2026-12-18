@@ -1,6 +1,6 @@
 ## Data Engineer · CDC, Streaming, Lakehouse
 
-10 years in software, 8+ years in data engineering. I build and run data platforms from CDC and streaming to an Iceberg lakehouse and BI. When the root cause is in open source, I fix it upstream: 235 PRs to 134 repositories since 2018, 102 merged.
+10 years in software, 8+ years in data engineering. I build and run data platforms from CDC and streaming to an Iceberg lakehouse and BI. When the root cause is in open source, I fix it upstream: 235 PRs to 134 repositories since 2018, 103 merged.
 
 At scale: CDC for about 200 MySQL tables into Iceberg on a 3-minute commit cycle, millions of app events a day, 1,300+ Airflow DAGs, and a log system handling hundreds of millions of events a day.
 
@@ -49,6 +49,7 @@ At scale: CDC for about 200 MySQL tables into Iceberg on a 3-minute commit cycle
 - **Bacon**: fixed the README example that used the removed `--path` option, now `--project` ([#476](https://github.com/Canop/bacon/pull/476))
 - **delta-rs**: fixed Python docs that called methods `DeltaTable` does not have, using the real public ones ([#5231](https://github.com/delta-io/delta-rs/pull/5231))
 - **Apache Camel**: fixed the dead A2A protocol and Camel Karaf links in the README ([#32138](https://github.com/apache/camel/pull/32138))
+- **Oxc**: pointed the `MAINTENANCE.md` Oxlint ecosystem CI link at `oxlint-ci.yml` instead of the removed `ci.yml` that returned 404 ([#31591](https://github.com/oxc-project/oxc/pull/31591))
 - **Apache Paimon Rust**: fixed five dead links in the READMEs and the DataFusion crate homepage ([#1708](https://github.com/apache/paimon-rust/pull/1708))
 - **Apache Paimon Rust**: saved the integration CI caches only on push so PR caches stop evicting the main ones ([#1707](https://github.com/apache/paimon-rust/pull/1707))
 
