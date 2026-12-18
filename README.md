@@ -1,6 +1,6 @@
 ## Data Engineer · CDC, Streaming, Lakehouse
 
-10 years in software, 8+ years in data engineering. I build and run data platforms from CDC and streaming to an Iceberg lakehouse and BI. When the root cause is in open source, I fix it upstream: 234 PRs to 133 repositories since 2018, 87 merged.
+10 years in software, 8+ years in data engineering. I build and run data platforms from CDC and streaming to an Iceberg lakehouse and BI. When the root cause is in open source, I fix it upstream: 234 PRs to 133 repositories since 2018, 88 merged.
 
 At scale: CDC for about 200 MySQL tables into Iceberg on a 3-minute commit cycle, millions of app events a day, 1,300+ Airflow DAGs, and a log system handling hundreds of millions of events a day.
 
@@ -36,6 +36,7 @@ At scale: CDC for about 200 MySQL tables into Iceberg on a 3-minute commit cycle
 - **Starship**: saved the CI rust-cache only on pushes to `main` and `v1-main` (`save-if`), so PR runs stop filling the 10 GB Actions cache quota ([#7978](https://github.com/starship/starship/pull/7978))
 - **Apache GraphAr (incubating)**: replaced the Acero docs link in the README benchmark notes that returned 404 with the moved `acero/overview.html` ([#1080](https://github.com/apache/incubator-graphar/pull/1080))
 - **Mermaid**: fixed the README logo, book banner image and doc links that 404ed after the docs moved, pointing them at `packages/docs` and removing links with no replacement page ([#9431](https://github.com/mermaid-js/mermaid/pull/9431))
+- **Apache IoTDB**: replaced the two CI badges at the top of `README_ZH.md` that pointed at deleted workflows (404) with the `Unit-Test` and `codecov` badges `README.md` already uses ([#19697](https://github.com/apache/iotdb/pull/19697))
 - **delta-rs**: fixed Python docs that called methods `DeltaTable` does not have, using the real public ones ([#5231](https://github.com/delta-io/delta-rs/pull/5231))
 
 ### In review
