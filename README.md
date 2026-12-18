@@ -1,6 +1,6 @@
 ## Data Engineer · CDC, Streaming, Lakehouse
 
-10 years in software, 8+ years in data engineering. I build and run data platforms from CDC and streaming to an Iceberg lakehouse and BI. When the root cause is in open source, I fix it upstream: 235 PRs to 134 repositories since 2018, 97 merged.
+10 years in software, 8+ years in data engineering. I build and run data platforms from CDC and streaming to an Iceberg lakehouse and BI. When the root cause is in open source, I fix it upstream: 235 PRs to 134 repositories since 2018, 99 merged.
 
 At scale: CDC for about 200 MySQL tables into Iceberg on a 3-minute commit cycle, millions of app events a day, 1,300+ Airflow DAGs, and a log system handling hundreds of millions of events a day.
 
@@ -23,6 +23,7 @@ At scale: CDC for about 200 MySQL tables into Iceberg on a 3-minute commit cycle
 - **audb**: fixed stream shuffle losing rows with duplicated index entries ([#610](https://github.com/audeering/audb/pull/610))
 - **oh-my-claudecode**: moved the lint and path-gate CI jobs from Node 20 to Node 24, where `npm ci` takes under 10 s instead of ~60 s despite a cache hit ([#5353](https://github.com/Yeachan-Heo/oh-my-claudecode/pull/5353))
 - **Orca**: dropped a mobile web bundle CI cache that never got a hit ([#67611](https://github.com/stablyai/orca/pull/67611))
+- **Apache Hop**: restored the Maven cache on PR builds and saved it only on pushes, so PR runs stop filling the 10 GB Actions cache quota ([#10062](https://github.com/apache/hop/pull/10062))
 - **ast-grep**: keyed the clippy CI cache on `Cargo.lock` and saved it only on main, so PR runs stop filling the 10 GB cache quota ([#3185](https://github.com/ast-grep/ast-grep/pull/3185))
 - **Faiss**: saved the CI ccache only on main, so PR-scoped caches (about half of the 10 GB quota) stop piling up ([#6091](https://github.com/facebookresearch/faiss/commit/3634d63b734440a1bc3895bae9e2293c69799fe2))
 - **Pinpoint**: saved the maven workflow's m2 (about 2.4 GB) and node_install caches only on push, so PR runs stop saving their own caches ([#14896](https://github.com/pinpoint-apm/pinpoint/pull/14896))
@@ -42,6 +43,7 @@ At scale: CDC for about 200 MySQL tables into Iceberg on a 3-minute commit cycle
 - **UnoCSS**: fixed the license link in the `reset` preset README that pointed at a missing `./LICENSE`, now `LICENSE.md` ([#5581](https://github.com/unocss/unocss/pull/5581))
 - **Mermaid**: fixed the README logo, book banner image and doc links that 404ed after the docs moved, pointing them at `packages/docs` and removing links with no replacement page ([#9431](https://github.com/mermaid-js/mermaid/pull/9431))
 - **Apache IoTDB**: replaced the two CI badges at the top of `README_ZH.md` that pointed at deleted workflows (404) with the `Unit-Test` and `codecov` badges `README.md` already uses ([#19697](https://github.com/apache/iotdb/pull/19697))
+- **Apache SkyWalking**: fixed two 404 links in the trace data protocol doc by pointing them at their current locations ([#14327](https://github.com/apache/skywalking/pull/14327))
 - **Apache brpc**: replaced the HTTP/2 spec link in the overview docs that returned 404 with the RFC 9113 page ([#3823](https://github.com/apache/brpc/pull/3823)), and made CI build caches save only on master push and restore-only on pull requests ([#3822](https://github.com/apache/brpc/pull/3822))
 - **Apache Druid**: fixed three dead README links: removed the CodeQL Config badge row for a deleted workflow, and repointed the 404 querying docs link and the website-src `_data` path ([#21222](https://github.com/apache/druid/pull/21222))
 - **Bacon**: fixed the README example that used the removed `--path` option, now `--project` ([#476](https://github.com/Canop/bacon/pull/476))
