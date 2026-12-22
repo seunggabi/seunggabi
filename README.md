@@ -1,8 +1,8 @@
 ## Data Engineer · CDC, Streaming, Lakehouse
 
-10 years in software, 8+ years in data engineering. I build and run data platforms from CDC and streaming to an Iceberg lakehouse and BI. When the root cause is in open source, I fix it upstream: 235 PRs to 134 repositories since 2018, 103 merged.
+10 years in software, 8+ years in data engineering. I build and run data platforms from CDC and streaming to an Iceberg lakehouse and BI. When the root cause is in open source, I fix it upstream: 103 merged PRs since 2018, 32 of them in Apache Superset.
 
-At scale: CDC for about 200 MySQL tables into Iceberg on a 3-minute commit cycle, millions of app events a day, 1,300+ Airflow DAGs, and a log system handling hundreds of millions of events a day.
+At scale: CDC for 197 MySQL tables into Iceberg on a 3-minute commit cycle, about 1.7 million app events a day, 1,200+ Airflow DAGs, and (at NAVER) a log system handling hundreds of millions of events a day.
 
 [![Blog](https://img.shields.io/badge/-Blog-0A66C2?style=flat-square)](https://seunggabi.github.io/)
 [![Portfolio](https://img.shields.io/badge/-Portfolio-2E7D32?style=flat-square)](https://seunggabi.github.io/portfolio/)
@@ -14,15 +14,15 @@ At scale: CDC for about 200 MySQL tables into Iceberg on a 3-minute commit cycle
 
 - **Apache Superset**: proposed and shipped an optional download reason for CSV/XLSX exports ([SIP-230](https://github.com/apache/superset/issues/44512), [#44499](https://github.com/apache/superset/pull/44499)), `epoch_us` time format ([#44500](https://github.com/apache/superset/pull/44500)), `superset doctor` cache check ([#47120](https://github.com/apache/superset/pull/47120))
 - **Apache Spark**: `SparkSession.builder.config(Map)`, released in 3.4.0 ([#37478](https://github.com/apache/spark/pull/37478))
-- **Apache Airflow**: `TableauOperator` template fields ([#29360](https://github.com/apache/airflow/pull/29360)), Pools page auto-refresh ([#78609](https://github.com/apache/airflow/pull/78609))
+- **Apache Airflow**: `TableauOperator` template fields ([#29360](https://github.com/apache/airflow/pull/29360))
 - **PyAthena**: complex type parsing fix ([#763](https://github.com/pyathena-dev/PyAthena/pull/763))
-- **In review**: remote job JARs in `flink run` ([Flink #30140](https://github.com/apache/flink/pull/30140)), stuck DAG runs with `max_active_runs=1` ([Airflow #77603](https://github.com/apache/airflow/pull/77603), [#77604](https://github.com/apache/airflow/pull/77604))
+- **In progress**: case-insensitive `id-columns` in Kafka Connect ([Iceberg #19042](https://github.com/apache/iceberg/pull/19042)), stuck DAG runs with `max_active_runs=1` ([Airflow #77603](https://github.com/apache/airflow/pull/77603), [#77604](https://github.com/apache/airflow/pull/77604)), remote job JARs in `flink run` ([Flink #30140](https://github.com/apache/flink/pull/30140), draft)
 
 [More contributions →](https://seunggabi.github.io/portfolio/)
 
 ### Writing
 
-[seunggabi.github.io](https://seunggabi.github.io/): 140+ posts on CDC, Kafka Connect, Iceberg, Flink and Spark internals, and system design. In Korean, each with a short English summary.
+[seunggabi.github.io](https://seunggabi.github.io/): posts on CDC, Kafka Connect, Iceberg, Flink and Spark internals, and system design. In Korean, each with a short English summary.
 
 ### Side projects
 
