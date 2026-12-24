@@ -17,7 +17,7 @@ At scale: CDC for 197 MySQL tables into Iceberg on a 3-minute commit cycle, abou
 - **Apache Spark**: `SparkSession.builder.config(Map)`, released in 3.4.0 ([#37478](https://github.com/apache/spark/pull/37478))
 - **Apache Airflow**: `TableauOperator` template fields ([#29360](https://github.com/apache/airflow/pull/29360))
 - **PyAthena**: complex type parsing fix ([#763](https://github.com/pyathena-dev/PyAthena/pull/763))
-- **In progress**: stuck DAG runs with `max_active_runs=1` ([Airflow #77603](https://github.com/apache/airflow/pull/77603), [#77604](https://github.com/apache/airflow/pull/77604)), remote job JARs in `flink run` ([Flink #30140](https://github.com/apache/flink/pull/30140), draft)
+- **In progress**: stuck DAG runs with `max_active_runs=1` ([Airflow #77604](https://github.com/apache/airflow/pull/77604)), remote job JARs in `flink run` ([Flink #30140](https://github.com/apache/flink/pull/30140), draft)
 
 [More contributions →](https://seunggabi.github.io/portfolio/)
 
