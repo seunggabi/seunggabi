@@ -2,7 +2,7 @@
 
 10 years in software, 8+ years in data engineering. I build and run data platforms from CDC and streaming to an Iceberg lakehouse and BI. When the root cause is in open source, I fix it upstream: 129 merged PRs since 2018, 38 of them in Apache Superset.
 
-At scale: CDC for 197 MySQL tables into Iceberg on a 3-minute commit cycle, about 1.7 million app events a day, 1,200+ Airflow DAGs, and (at NAVER) a log system handling hundreds of millions of events a day.
+At scale: CDC for about 200 MySQL tables into Iceberg on a 3-minute commit cycle, about 1.7 million app events a day, 1,200+ Airflow DAGs, and (at NAVER) a log system handling hundreds of millions of events a day.
 
 [![Blog](https://img.shields.io/badge/-Blog-0A66C2?style=flat-square)](https://seunggabi.github.io/)
 [![Portfolio](https://img.shields.io/badge/-Portfolio-2E7D32?style=flat-square)](https://seunggabi.github.io/portfolio/)
