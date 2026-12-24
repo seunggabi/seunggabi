@@ -1,6 +1,6 @@
 ## Data Engineer · CDC, Streaming, Lakehouse
 
-10 years in software, 8+ years in data engineering. I build and run data platforms from CDC and streaming to an Iceberg lakehouse and BI. When the root cause is in open source, I fix it upstream: 103 merged PRs since 2018, 32 of them in Apache Superset.
+10 years in software, 8+ years in data engineering. I build and run data platforms from CDC and streaming to an Iceberg lakehouse and BI. When the root cause is in open source, I fix it upstream: 129 merged PRs since 2018, 38 of them in Apache Superset.
 
 At scale: CDC for 197 MySQL tables into Iceberg on a 3-minute commit cycle, about 1.7 million app events a day, 1,200+ Airflow DAGs, and (at NAVER) a log system handling hundreds of millions of events a day.
 
@@ -13,10 +13,11 @@ At scale: CDC for 197 MySQL tables into Iceberg on a 3-minute commit cycle, abou
 ### Open source highlights
 
 - **Apache Superset**: proposed and shipped an optional download reason for CSV/XLSX exports ([SIP-230](https://github.com/apache/superset/issues/44512), [#44499](https://github.com/apache/superset/pull/44499)), `epoch_us` time format ([#44500](https://github.com/apache/superset/pull/44500)), `superset doctor` cache check ([#47120](https://github.com/apache/superset/pull/47120))
+- **Apache Iceberg**: case-insensitive `id-columns` in Kafka Connect ([#19042](https://github.com/apache/iceberg/pull/19042))
 - **Apache Spark**: `SparkSession.builder.config(Map)`, released in 3.4.0 ([#37478](https://github.com/apache/spark/pull/37478))
 - **Apache Airflow**: `TableauOperator` template fields ([#29360](https://github.com/apache/airflow/pull/29360))
 - **PyAthena**: complex type parsing fix ([#763](https://github.com/pyathena-dev/PyAthena/pull/763))
-- **In progress**: case-insensitive `id-columns` in Kafka Connect ([Iceberg #19042](https://github.com/apache/iceberg/pull/19042)), stuck DAG runs with `max_active_runs=1` ([Airflow #77603](https://github.com/apache/airflow/pull/77603), [#77604](https://github.com/apache/airflow/pull/77604)), remote job JARs in `flink run` ([Flink #30140](https://github.com/apache/flink/pull/30140), draft)
+- **In progress**: stuck DAG runs with `max_active_runs=1` ([Airflow #77603](https://github.com/apache/airflow/pull/77603), [#77604](https://github.com/apache/airflow/pull/77604)), remote job JARs in `flink run` ([Flink #30140](https://github.com/apache/flink/pull/30140), draft)
 
 [More contributions →](https://seunggabi.github.io/portfolio/)
 
