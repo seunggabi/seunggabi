@@ -1,6 +1,6 @@
 ## Data Engineer · CDC, Streaming, Lakehouse
 
-10 years in software, 8+ years in data engineering. I build and run data platforms from CDC and streaming to an Iceberg lakehouse and BI. When the root cause is in open source, I fix it upstream: 129 merged PRs since 2018, 38 of them in Apache Superset.
+10 years in software, 8+ years in data engineering. I build and run data platforms from CDC and streaming to an Iceberg lakehouse and BI. When the root cause is in open source, I fix it upstream: 132 merged PRs since 2018, 39 of them in Apache Superset.
 
 At scale: CDC for about 200 MySQL tables into Iceberg on a 3-minute commit cycle, about 1.7 million app events a day, 1,200+ Airflow DAGs, and (at NAVER) a log system handling hundreds of millions of events a day.
 
@@ -17,6 +17,7 @@ At scale: CDC for about 200 MySQL tables into Iceberg on a 3-minute commit cycle
 - **Apache Spark**: `SparkSession.builder.config(Map)`, released in 3.4.0 ([#37478](https://github.com/apache/spark/pull/37478))
 - **Apache Airflow**: `TableauOperator` template fields ([#29360](https://github.com/apache/airflow/pull/29360))
 - **PyAthena**: complex type parsing fix ([#763](https://github.com/pyathena-dev/PyAthena/pull/763))
+- **IeumOffice**: median CI time cut from 53 to 27 minutes by splitting the test and e2e suites across parallel runners ([#944](https://github.com/pblsketch/ieumoffice/pull/944))
 - **In progress**: stuck DAG runs with `max_active_runs=1` ([Airflow #77604](https://github.com/apache/airflow/pull/77604)), remote job JARs in `flink run` ([Flink #30140](https://github.com/apache/flink/pull/30140), draft)
 
 [More contributions →](https://seunggabi.github.io/portfolio/)
