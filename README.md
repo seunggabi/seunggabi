@@ -4,9 +4,9 @@
 
 At scale: CDC for about 200 MySQL tables into Iceberg on a 3-minute commit cycle, about 1.7 million app events a day, 1,200+ Airflow DAGs, and (at NAVER) a log system handling hundreds of millions of events a day.
 
-[![Blog](https://img.shields.io/badge/-Blog-0A66C2?style=flat-square)](https://seunggabi.github.io/)
-[![Portfolio](https://img.shields.io/badge/-Portfolio-2E7D32?style=flat-square)](https://seunggabi.github.io/portfolio/)
-[![Resume](https://img.shields.io/badge/-Resume-555555?style=flat-square)](https://seunggabi.github.io/resume-en/)
+[![Blog](https://img.shields.io/badge/-Blog-0A66C2?style=flat-square)](https://seunggabi.com/)
+[![Portfolio](https://img.shields.io/badge/-Portfolio-2E7D32?style=flat-square)](https://seunggabi.com/portfolio/)
+[![Resume](https://img.shields.io/badge/-Resume-555555?style=flat-square)](https://seunggabi.com/resume-en/)
 [![Linkedin Badge](https://img.shields.io/badge/-LinkedIn-blue?style=flat-square&logo=Linkedin&logoColor=white&link=https://www.linkedin.com/in/seunggabi)](https://www.linkedin.com/in/seunggabi/)
 <a href="mailto:seunggabi@gmail.com"><img src="https://img.shields.io/badge/-seunggabi@gmail.com-333333?style=flat-square&logo=Gmail&logoColor=white"/></a>
 
@@ -20,11 +20,11 @@ At scale: CDC for about 200 MySQL tables into Iceberg on a 3-minute commit cycle
 - **IeumOffice**: median CI time cut from 53 to 27 minutes by splitting the test and e2e suites across parallel runners ([#944](https://github.com/pblsketch/ieumoffice/pull/944))
 - **In progress**: stuck DAG runs with `max_active_runs=1` ([Airflow #77604](https://github.com/apache/airflow/pull/77604)), remote job JARs in `flink run` ([Flink #30140](https://github.com/apache/flink/pull/30140), draft)
 
-[More contributions →](https://seunggabi.github.io/portfolio/)
+[More contributions →](https://seunggabi.com/portfolio/)
 
 ### Writing
 
-[seunggabi.github.io](https://seunggabi.github.io/): posts on CDC, Kafka Connect, Iceberg, Flink and Spark internals, and system design. In Korean, each with a short English summary.
+[seunggabi.com](https://seunggabi.com/): posts on CDC, Kafka Connect, Iceberg, Flink and Spark internals, and system design. In Korean, each with a short English summary.
 
 ### Side projects
 
