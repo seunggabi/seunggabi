@@ -32,3 +32,14 @@ At scale: CDC for about 200 MySQL tables into Iceberg on a 3-minute commit cycle
 - [Agent Tabs](https://github.com/seunggabi/jetbrains-agent-tabs): git branch and agent state on JetBrains IDE window tabs
 - [agent-kakao](https://github.com/seunggabi/agent-kakao): CLI and MCP server for KakaoTalk desktop
 - [mac-ops](https://github.com/seunggabi/mac-ops): macOS cleanup CLI with a 72-hour undo
+
+### AI usage
+
+<a href="https://heatmap.seunggabi.com/">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://heatmap.seunggabi.com/api/heatmap?colorScheme=dark&stats=false&weekday=false&start=2026-01-01">
+    <img alt="Heatmap of my daily AI coding cost since January 2026" src="https://heatmap.seunggabi.com/api/heatmap?colorScheme=light&stats=false&weekday=false&start=2026-01-01" width="100%">
+  </picture>
+</a>
+
+Daily Claude Code and Codex cost, built with [ai-heatmap](https://github.com/seunggabi/ai-heatmap).
