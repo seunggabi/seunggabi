@@ -37,8 +37,8 @@ At scale: CDC for about 200 MySQL tables into Iceberg on a 3-minute commit cycle
 
 <a href="https://heatmap.seunggabi.com/">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://heatmap.seunggabi.com/api/heatmap?colorScheme=dark&stats=false&weekday=false&start=2026-01-01">
-    <img alt="Heatmap of my daily AI coding cost since January 2026" src="https://heatmap.seunggabi.com/api/heatmap?colorScheme=light&stats=false&weekday=false&start=2026-01-01" width="100%">
+    <source media="(prefers-color-scheme: dark)" srcset="https://heatmap.seunggabi.com/api/heatmap?colorScheme=dark&stats=false&weekday=false&start=2026-01-01&days=365">
+    <img alt="Heatmap of my daily AI coding cost over the last year" src="https://heatmap.seunggabi.com/api/heatmap?colorScheme=light&stats=false&weekday=false&start=2026-01-01&days=365" width="100%">
   </picture>
 </a>
 
