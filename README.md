@@ -28,7 +28,7 @@ At scale: CDC for about 200 MySQL tables into Iceberg on a 3-minute commit cycle
 
 ### Side projects
 
-- [claude-dashboard](https://github.com/seunggabi/claude-dashboard): k9s-style TUI for Claude Code sessions
+- [agent9s](https://github.com/seunggabi/agent9s) (formerly claude-dashboard): k9s-style TUI for Claude Code and Codex sessions
 - [Agent Tabs](https://github.com/seunggabi/jetbrains-agent-tabs): git branch and agent state on JetBrains IDE window tabs
 - [agent-kakao](https://github.com/seunggabi/agent-kakao): CLI and MCP server for KakaoTalk desktop
 - [mac-ops](https://github.com/seunggabi/mac-ops): macOS cleanup CLI with a 72-hour undo
